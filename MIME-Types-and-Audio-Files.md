@@ -1,3 +1,5 @@
+To play all audio formats supported by Audio Player, it can be necessary to add unknown formats to ownCloud/Nextcloud. The formats `.m4a` and `.m4b` were added in ownCloud/Nextcloud 9.1.0.
+
 ### Add custom aliases
 
 By default ownCloud/Nextcloud is distributed with `resources/config/mimetypealiases.dist.json`. Do not modify this file, as it will be replaced when ownCloud/Nextcloud is updated. Instead, create your own `config/mimetypealiases.json` file with your custom aliases.
