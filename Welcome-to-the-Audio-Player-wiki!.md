@@ -1,5 +1,3 @@
-# Welcome to the Audio Player wiki!
-
 ## User Documentation
 
 - Basic usage of Audio Player
