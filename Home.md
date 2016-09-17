@@ -12,7 +12,7 @@ _To be continued …_
 ## Admin Documentation
 
 - [MIME types and audio files](https://github.com/rello/audioplayer/wiki/mime-types-and-audio-files)
-- Installation instructions
+- [Installation instructions](https://github.com/Rello/audioplayer/wiki/Installation-Instructions)
 
 _To be continued …_
 
