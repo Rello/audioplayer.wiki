@@ -6,26 +6,15 @@ By default ownCloud/Nextcloud is distributed with `resources/config/mimetypealia
 
 After that you have to update the table `*PREFIX*mimetypes` with the newly added MIME types and correct the file mappings in the table `*PREFIX*filecache` with occ command `./occ maintenance:mimetype:update-db --repair-filecache` as well as the `core/js/mimetypelist.js` with command `./occ maintenance:mimetype:update-js`.
 
-- - -
+### File formats and corresponding MIME types
 
-### File formats
-
-* `.m4a`
-* `.m4b`
-* `.mp3`
-* `.ogg`
-* `.wav`
-* `.flac` *¹
-* `.m3u` *¹
-* `.m3u8` *¹
-
-### MIME types
-
-* `audio/mp4`
-* `audio/mpeg`
-* `audio/ogg`
-* `audio/wav`
-* `audio/flac` *¹
-* `audio/mpegurl` *¹
+* `.m4a` – `audio/mp4`
+* `.m4b` – `audio/mp4`
+* `.mp3` – `audio/mpeg`
+* `.ogg` – `audio/ogg`
+* `.wav` – `audio/wav`
+* `.m3u` – `audio/mpegurl` *¹
+* `.m3u8` – `audio/mpegurl` *¹
+* `.flac` – `audio/flac` *¹
 
 *¹ Not yet supported by Audio Player.
