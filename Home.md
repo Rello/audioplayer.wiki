@@ -1,5 +1,9 @@
 ## Welcome to the Audio Player wiki!
 
+### Issue Tracker
+
+Please don't hijack issues. Open a new issue if your problem is not directly related to the problem of the user who has opened the issue. Inappropriate or unnecessary comments will be removed for readability.
+
 ### Development
 
 The main function of Audio Player is _to play audio files_, such as music, radio plays, and audio recordings. The ID3 tag editor is an additional function with no guarantee of completeness or error-free functionality.
