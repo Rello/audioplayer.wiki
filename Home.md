@@ -1,13 +1,23 @@
-## Welcome to the Audio Player wiki!
+# Welcome to the Audio Player wiki!
 
-### Issue Tracker
+## User Documentation
+
+- [Cyrillic Symbol Handling](https://github.com/rello/audioplayer/wiki/cyrillic-symbol-handling)
+
+_To be continued …_
+
+## Admin Documentation
+
+- [MIME Types and Audio Files](https://github.com/rello/audioplayer/wiki/mime-types-and-audio-files)
+
+_To be continued …_
+
+## Issue Tracker
 
 Please don't hijack issues. Open a new issue if your problem is not directly related to the problem of the user who has opened the issue. Inappropriate or unnecessary comments will be removed for readability.
 
-### Development
+## Development
 
 The main function of Audio Player is _to play audio files_, such as music, radio plays, and audio recordings. The ID3 tag editor is an additional function with no guarantee of completeness or error-free functionality.
 
 Cover search and tag editing are nice to have but the major development goes in the direction of playing additional codecs.
-
-_To be continued …_
