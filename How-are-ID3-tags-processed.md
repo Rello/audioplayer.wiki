@@ -1,17 +1,17 @@
-The scanner is processing the ID3.v2 information in UTF-8 of an audio file.
+The scanner is processing the [ID3v2](http://id3.org/) information in UTF-8 of an audio file.
 The following fields are extracted:
-* album
-* genre
-* year
-* artist
-* band (album artist)
-* title
-* track_number
-* bitrate
-* picture
-* playtime_string (length)
+* Album
+* Genre
+* Year
+* Artist
+* Album Artist / Band
+* Title
+* Track Number
+* Bitrate (kBit/s)
+* Attached Picture (covers)
+* Length (milliseconds)
 
-### What is the album artist?
+## What is the Album Artist?
 During the display of the album cover art view, the following logic applies:
 * check if an album artist is stored for the album => display as album artist
 * if no album artist exists, load all artists from the tracks of the album
