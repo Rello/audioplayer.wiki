@@ -1,6 +1,6 @@
 # Welcome to the Audio Player wiki!
 ## User Documentation
-- Basic usage of Audio Player
+- [Basic usage of Audio Player](https://github.com/Rello/audioplayer/wiki/basic-usage-of-audio-player) (tbc)
 - [History of Audio Player](https://github.com/rello/audioplayer/wiki/history-of-audio-player)
 - [Cyrillic symbol handling](https://github.com/rello/audioplayer/wiki/cyrillic-symbol-handling)
 - [How are ID3 tags processed](https://github.com/Rello/audioplayer/wiki/How-are-ID3-tags-processed)
