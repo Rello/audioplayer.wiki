@@ -1,8 +1,8 @@
-####V1.0
-<img src="https://raw.githubusercontent.com/Rello/screenshots/0db3bc55c6b99c12e870c9e2f9b09d86022561f2/audioplayer_main.png" width="400"><img src="https://raw.githubusercontent.com/Rello/screenshots/4dc8504294ea9ee90b368e1815ec47d2e204b5d0/audioplayer_lists.png" width="180"><br>
+## v1.0.0 – 2016-07-18
+<img src="https://raw.githubusercontent.com/rello/screenshots/0db3bc55c6b99c12e870c9e2f9b09d86022561f2/audioplayer_main.png" alt="Audio Player 1.0.0 Main" width="400" height="222" title="Audio Player 1.0.0 Main">     <img src="https://raw.githubusercontent.com/rello/screenshots/4dc8504294ea9ee90b368e1815ec47d2e204b5d0/audioplayer_lists.png" alt="Audio Player 1.0.0 Navigation" width="180" height="217" title="Audio Player 1.0.0 Navigation">
 
-####V1.2.0
-<img src="https://raw.githubusercontent.com/Rello/screenshots/6ebc2164eb7ed64d816bf0873c68d01614710823/audioplayer_main.png" width="400"><img src="https://raw.githubusercontent.com/Rello/screenshots/b0a8894389dae7d8a724102f7c3e32c585613999/audioplayer_lists.png" width="180"><br>
+## v1.2.0 – 2016-09-09
+<img src="https://raw.githubusercontent.com/rello/screenshots/6ebc2164eb7ed64d816bf0873c68d01614710823/audioplayer_main.png" alt="Audio Player 1.2.0 Main" width="400" height="262" title="Audio Player 1.2.0 Main">     <img src="https://raw.githubusercontent.com/rello/screenshots/b0a8894389dae7d8a724102f7c3e32c585613999/audioplayer_lists.png" alt="Audio Player 1.2.0 Navigation" width="180" height="232" title="Audio Player 1.2.0 Navigation">
 
-####V1.2.1
-<img src="https://raw.githubusercontent.com/Rello/screenshots/7b28c9e4c4ec8f1f87500730c281fa91d3e38cfa/audioplayer_main.png" width="400"><img src="https://raw.githubusercontent.com/Rello/screenshots/master/audioplayer_lists.png"  width="180">
+## v1.2.1 – 2016-09-18
+<img src="https://raw.githubusercontent.com/rello/screenshots/master/audioplayer_main.png" alt="Audio Player 1.2.1 Main" width="400" height="267" title="Audio Player 1.2.1 Main">     <img src="https://raw.githubusercontent.com/rello/screenshots/master/audioplayer_lists.png" alt="Audio Player 1.2.1 Navigation" width="180" height="238" title="Audio Player 1.2.1 Navigation">
