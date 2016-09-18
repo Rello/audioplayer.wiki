@@ -3,8 +3,8 @@ Audio Player is best installed via the App Store of [ownCloud](https://apps.ownc
 As we are still waiting the official review, experimental apps have to be enabled.
 To do this, please click the gear icon in the left lower corner of the Apps page of your cloud.
 
-### Known Issues with other apps
-
-Audio Player does not work or may not work correctly if one of the following apps installed:
-* MP3 Player
-* Music
+## Known Issues
+1. Audio Player does not work or may not work correctly if one of the following apps installed:  
+  * MP3 Player
+  * Music
+2. Audio Player does not work or may not work correctly with _Microsoft Internet Explorer_ and/or _Microsoft Edge_.
