@@ -1,16 +1,16 @@
 # Welcome to the Audio Player wiki!
 ## User Documentation
-- [Basic usage of Audio Player](https://github.com/Rello/audioplayer/wiki/basic-usage-of-audio-player) (tbc)
+- [Basic usage of Audio Player](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player) (tbc)
 - [History of Audio Player](https://github.com/rello/audioplayer/wiki/history-of-audio-player)
 - [Cyrillic symbol handling](https://github.com/rello/audioplayer/wiki/cyrillic-symbol-handling)
-- [How are ID3 tags processed](https://github.com/Rello/audioplayer/wiki/How-are-ID3-tags-processed)
+- [How are ID3 tags processed](https://github.com/rello/audioplayer/wiki/how-are-id3-tags-processed)
 
 ## Admin Documentation
-- [MIME types and audio files](https://github.com/rello/audioplayer/wiki/mime-types-and-audio-files)
-- [Installation instructions](https://github.com/Rello/audioplayer/wiki/Installation-Instructions)
+- [Audio files and MIME types](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types)
+- [Installation instructions](https://github.com/rello/audioplayer/wiki/installation-instructions)
 
 ## Issue Tracker
-Please don't hijack issues. Open a new issue if your problem is not directly related to the problem of the user who has opened the issue. Inappropriate or unnecessary comments will be removed for readability.
+Please don't hijack issues. Open a [new issue](https://github.com/rello/audioplayer/issues/new) if your problem is not directly related to the problem of the user who has opened the issue. Inappropriate or unnecessary comments will be removed for readability.
 
 ## Discussion
 You may talk about Audio Player in the appropriate [Nextcloud forum](https://help.nextcloud.com/c/apps/audioplayer "audioplayer - Nextcloud community").
