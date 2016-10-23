@@ -9,7 +9,7 @@ Options:<br>
 `--all` scan all audio files of all known users<br>
 `--debug` run the scan in debug mode (memory usage)
 
-<br><br>
+<br>
 **audioplayer:reset** [options] [--] [< user_id >]...
 
 Arguments:<br>
