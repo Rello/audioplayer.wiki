@@ -8,7 +8,7 @@
 ## Admin Documentation
 - [Audio files and MIME types](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types)
 - [Installation instructions](https://github.com/rello/audioplayer/wiki/installation-instructions)
-- [occ command line (v1.3)](https://github.com/Rello/audioplayer/wiki/occ-command-line)
+- [occ command line (v1.3)](https://github.com/Rello/audioplayer/wiki/occ-command-line-(v1.3))
 
 ## Issue Tracker
 Please don't hijack issues. Open a [new issue](https://github.com/rello/audioplayer/issues/new) if your problem is not directly related to the problem of the user who has opened the issue. Inappropriate or unnecessary comments will be removed for readability.
