@@ -1,6 +1,6 @@
 The main activities can be performed from occ:
 *  e.g. resetting the library for all users 
-*  e.b. starting a global rescan e.g. in case of app version upgrades
+*  e.g. starting a global rescan e.g. in case of app version upgrades
 <br><br>
 
 **occ audioplayer:scan** [options] [--] [< user_id >]...
