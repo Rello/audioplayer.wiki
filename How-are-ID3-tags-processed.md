@@ -17,3 +17,9 @@ During the display of the album cover art view, the following logic applies:
 * if no album artist exists, load all artists from the tracks of the album
 * if all the same artists => display as album artist
 * if there is more than one artist => display "various" as album artist
+
+## Cover Arts
+* ID3 tags are searched for included cover arts
+* if no image is found, the cover from the folder of the audio file is searched in the following sequence:
+
+cover.jpg -> cover.png -> folder.jpg -> folder.png
