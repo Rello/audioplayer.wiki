@@ -7,7 +7,7 @@ To specify a dedicated folder of audio files, please to the personal user settin
 Here, a single folder can be specified for indexing.
 
 # Exclude Selection
-To exclude a folder, you have to create a .noaudio file (empty file with just that name; no other ending) inside that folder. This is also necessary in subfolders, to exclude them.
+To exclude a folder, you have to create a **.noaudio** file (empty file with just that name; no other ending) inside that folder. This is also necessary in subfolders, to exclude them.
 
 ****Hint 1: **** the file can be created via the "+" button of the files application. Please take care that the default ending of ".txt" is removed during the creation.
 
