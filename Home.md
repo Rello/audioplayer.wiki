@@ -6,6 +6,8 @@
 - [How are ID3 tags processed (including cover art)](https://github.com/rello/audioplayer/wiki/how-are-id3-tags-processed)
 - [How to specify media folder](https://github.com/Rello/audioplayer/wiki/Specific-media-folder)
 
+[![Donate](https://img.shields.io/badge/Donate-Bitcoin-yellow.svg?style=flat)](https://github.com/Rello/audioplayer/wiki/Donate)
+
 ## Admin Documentation
 - [Audio files and MIME types](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types)
 - [Installation instructions](https://github.com/rello/audioplayer/wiki/installation-instructions)
