@@ -11,4 +11,4 @@ To do this, please click the gear icon in the left lower corner of the Apps page
   * Microsoft Edge
   * Opera
 3. Due to performance limitations of the interface, not all forms of external storage are recommended:
-  * WebDav
+  * WebDAV
