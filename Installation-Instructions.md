@@ -10,5 +10,5 @@ To do this, please click the gear icon in the left lower corner of the Apps page
   * Microsoft Internet Explorer
   * Microsoft Edge
   * Opera
-3. Due to performance limitations of the interface, not all forms of external storage are recommended:
+3. Due to performance limitations of the interface, the following types of external storage are not recommended:
   * WebDAV
