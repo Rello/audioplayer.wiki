@@ -6,5 +6,4 @@ To do this, please click the gear icon in the left lower corner of the Apps page
 ## Known Issues
 1. Audio Player does not work or may not work correctly if one of the following apps activated:  
   * [MP3 Player](https://github.com/libasys/audios)
-  * [Music](https://github.com/owncloud/music)
 2. Audio Player does not work or may not work correctly with _Microsoft Internet Explorer_ and/or _Microsoft Edge_ as well as _Opera_.
