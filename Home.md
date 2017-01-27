@@ -4,7 +4,7 @@
 - [History of Audio Player](https://github.com/rello/audioplayer/wiki/history-of-audio-player)
 - [Cyrillic symbol handling](https://github.com/rello/audioplayer/wiki/cyrillic-symbol-handling)
 - [How are ID3 tags processed (including cover art)](https://github.com/rello/audioplayer/wiki/how-are-id3-tags-processed)
-- [How to specify media folder](https://github.com/Rello/audioplayer/wiki/Specific-media-folder)
+- [How to specify media folder (inkl. external storage)](https://github.com/Rello/audioplayer/wiki/Specific-media-folder-(inkl.-external-storage))
 
 ## Admin Documentation
 - [Audio files and MIME types](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types)
