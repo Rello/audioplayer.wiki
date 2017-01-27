@@ -19,7 +19,7 @@ During the display of the album cover art view, the following logic applies:
 * if there is more than one artist => display "various" as album artist
 
 ## Cover Arts
-* The cover from the folder of the audio file is searched in the following sequence:<bR>
-cover.jpg -> cover.png -> folder.jpg -> folder.png
+* The cover from the folder of the audio file is searched in the following sequence:<br>
+`cover.jpg` –> `cover.png` –> `folder.jpg` –> `folder.png`
 
-* if now folder image is found, ID3 tags are searched for included cover arts
+* If no folder image is found, ID3 tags are searched for included cover arts.
