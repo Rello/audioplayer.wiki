@@ -1,6 +1,12 @@
-As of V.1.3
-
 Per default, the whole user folder is searched for available mime-types and all audio files are indexed within Audio Player.
+
+# External Storage
+Audio Player does not search for titles on file level.<br> 
+Only these files can be indexed, which are already "known" to oC/Nc (indexed in the _filecache table; because of the mimetype filter required).<br>
+If a new external storage is connected, either the folders need to be navigated once, or `occ files:scan` needs to be executed to populate all files.
+
+****Attention: **** WebDAV is not recommended to to performance limitations.
+
 
 # Include Selection
 To specify a dedicated folder of audio files, please to the personal user settings and choose the Audio Player section.
