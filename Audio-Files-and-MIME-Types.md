@@ -12,6 +12,7 @@ After that you have to update the table `*PREFIX*mimetypes` with the newly added
 		"m4b": ["audio/mp4"],
 		"mp3": ["audio/mpeg"],
 		"ogg": ["audio/ogg"],
+		"opus": ["audio/ogg"],
 		"wav": ["audio/wav"],
 	}
 
