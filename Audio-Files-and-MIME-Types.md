@@ -21,5 +21,6 @@ After that you have to update the table `*PREFIX*mimetypes` with the newly added
 		"flac": ["audio/flac"],
 		"m3u": ["audio/mpegurl", "text/plain"],
 		"m3u8": ["audio/mpegurl", "text/plain"],
+		"pls": ["audio/x-scpls", "text/plain"],
 		"xspf": ["application/xspf+xml", "text/plain"],
 	}
