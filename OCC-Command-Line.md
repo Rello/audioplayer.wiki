@@ -1,7 +1,13 @@
 The main activities can be performed from occ:
-*  e.g. resetting the library for all users 
-*  e.g. starting a global rescan e.g. in case of app version upgrades
-<br><br>
+*  resetting the music library for one user
+*  resetting the music library for all users
+*  initial search for audio files for one user
+*  initial search for audio files for all users
+*  starting a global rescan e.g. in case of:
+  *  app version upgrades
+  *  changed audio files (tags, cover)
+
+---
 
 `occ audioplayer:scan [options] [--] [< user_id >]…`
 
@@ -12,7 +18,8 @@ Options:<br>
 `--all` scan all audio files of all known users<br>
 `--debug` run the scan in debug mode (memory usage!)
 
-<br>
+---
+
 `occ audioplayer:reset [options] [--] [< user_id >]…`
 
 Arguments:<br>
@@ -21,7 +28,7 @@ Arguments:<br>
 Options:<br>
 `--all` reset the whole library of all known users
 
-### Examples:
+## Examples
 `sudo -u www-data php occ audioplayer:scan username --debug`<br>
 `sudo -u www-data php occ audioplayer:scan username1 username2`<br>
 `sudo -u www-data php occ audioplayer:scan all`<br>
