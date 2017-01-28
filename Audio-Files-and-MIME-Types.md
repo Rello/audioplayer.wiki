@@ -6,19 +6,20 @@ By default ownCloud/Nextcloud is distributed with `resources/config/mimetypemapp
 After that you have to update the table `*PREFIX*mimetypes` with the newly added MIME types and correct the file mappings in the table `*PREFIX*filecache` with occ command `./occ maintenance:mimetype:update-db --repair-filecache` as well as the `core/js/mimetypelist.js` with command `./occ maintenance:mimetype:update-js`.
 
 ## Content of `mimetypemapping.json`
-    {
-    	…
-    	"m4a": ["audio/mp4"],
-    	"m4b": ["audio/mp4"],
-    	"mp3": ["audio/mpeg"],
-    	"ogg": ["audio/ogg"],
-    	"wav": ["audio/wav"],
-    }
+	{
+		…
+		"m4a": ["audio/mp4"],
+		"m4b": ["audio/mp4"],
+		"mp3": ["audio/mpeg"],
+		"ogg": ["audio/ogg"],
+		"wav": ["audio/wav"],
+	}
 
-### Not yet supported by Audio Player
-    {
-    	…
-    	"flac": ["audio/flac"],
-    	"m3u": ["audio/mpegurl", "text/plain"],
-    	"m3u8": ["audio/mpegurl", "text/plain"],
-    }
+## Not yet supported by Audio Player
+	{
+		…
+		"flac": ["audio/flac"],
+		"m3u": ["audio/mpegurl", "text/plain"],
+		"m3u8": ["audio/mpegurl", "text/plain"],
+		"xspf": ["application/xspf+xml", "text/plain"],
+	}
