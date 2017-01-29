@@ -13,7 +13,7 @@ To exclude a folder, you have to create a `.noaudio` file (empty file with just 
 
 ## External Storage
 Audio Player does not search for titles on file level.<br> 
-Only these files can be indexed, which are already "known" to ownCloud/Nextcloud (indexed in the `filecache` table; because of the MIME type filter required).<br>
+Only these files can be indexed, which are already "known" to ownCloud/Nextcloud (indexed in the `*PREFIX*filecache` table; because of the MIME type filter required).<br>
 If a new external storage is connected, either the folders need to be navigated once, or `occ files:scan` needs to be executed to populate all files.
 
 **Attention:** WebDAV is not recommended due to performance limitations.
