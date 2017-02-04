@@ -1,1 +1,1 @@
-[![Donate](https://img.shields.io/badge/Donate-Bitcoin-blue.svg?style=flat)](https://github.com/rello/audioplayer/wiki/donate)
+[![Donate](https://img.shields.io/badge/donate-Bitcoin-blue.svg?style=flat)](https://github.com/rello/audioplayer/wiki/donate)
