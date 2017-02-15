@@ -31,5 +31,5 @@ Options:<br>
 ## Examples
 `sudo -u www-data php occ audioplayer:scan username --debug`<br>
 `sudo -u www-data php occ audioplayer:scan username1 username2`<br>
-`sudo -u www-data php occ audioplayer:scan all`<br>
+`sudo -u www-data php occ audioplayer:scan --all`<br>
 `sudo -u www-data php occ audioplayer:reset --all`
