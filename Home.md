@@ -12,7 +12,7 @@
 - [OCC Command-Line](https://github.com/rello/audioplayer/wiki/occ-command-line)
 
 ## Issue Tracker
-Please don't hijack issues. Open a [new issue](https://github.com/rello/audioplayer/issues/new) if your problem is not directly related to the problem of the user who has opened the issue. Inappropriate or unnecessary comments will be removed for readability.
+**Please don't hijack issues.** Open a [new issue](https://github.com/rello/audioplayer/issues/new) if your problem is not directly related to the problem of the user who has opened the issue. Inappropriate or unnecessary comments will be removed for readability.
 
 ## Discussion
 You may talk about Audio Player in the appropriate [Nextcloud forum](https://help.nextcloud.com/c/apps/audioplayer "audioplayer - Nextcloud community").
