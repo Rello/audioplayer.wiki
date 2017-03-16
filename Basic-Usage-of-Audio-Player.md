@@ -6,10 +6,11 @@ The right section hosts the display of the audio files dependent on the navigati
 ## Navigation / Selection
 - Playlists
 - Artists
+- Albums
+- Titles
 - Genres
 - Years
 - Folders
-- All
 
 _To be continued …_
 
