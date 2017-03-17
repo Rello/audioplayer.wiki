@@ -1,5 +1,6 @@
 # Welcome to the Audio Player wiki!
-## User Documentation
+## User Documentation 
+- [![Donate](https://img.shields.io/badge/donate-Bitcoin-blue.svg)](https://github.com/rello/audioplayer/wiki/donate)
 - [Basic Usage of Audio Player](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player) (tbc)
 - [History of Audio Player](https://github.com/rello/audioplayer/wiki/history-of-audio-player)
 - [Cyrillic Symbol Handling](https://github.com/rello/audioplayer/wiki/cyrillic-symbol-handling)
