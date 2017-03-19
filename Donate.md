@@ -7,4 +7,6 @@ A little motivation for drinks or so will keep the ideas flowing and the release
 
 `16nQD8sXX8jY2ThU6yiX6sViLTvcdMwLi6`
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DRPFWLHYU7ZZN)
+- - -
+
+[![Donate](https://img.shields.io/badge/donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DRPFWLHYU7ZZN)
