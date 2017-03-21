@@ -35,14 +35,14 @@ _To be continued …_
 ## ID3 Tag Editor
 _To be continued …_
 
-## Search integration
-Audio Player is integrated into the standard search of your cloud server.<br>
-The search can be initiated from within the files app and the Audio Player itself via the default search box in the menu bar and will show the results in the "Search result in other folders" section, starting with "Audio Player - ...".<br>
-The search input is validated against **title names, artists and albums** within your scanned library.<br>
+## Search Integration
+Audio Player is integrated into the standard search of your cloud.<br>
+The search can be initiated from within the Files app and the Audio Player app itself via the default search field (click on the magnifier in the upper right hand corner) and will show the results in the "Search results in other folders" section, starting with "Audio Player - ...".<br>
+The search input is validated against **titles, artists, and albums** within your scanned library.<br>
 
-Title and album results with both direct you to the corresponding album, pre-opened within Audio Player.
+Title and album results will both direct you to the corresponding album, pre-opened within Audio Player.
 Artist results will direct you to the artist category selection.
 
-Depending on your usage of Audio Player (category or graphical album view) the searched album will be pre-opened accordingly.
+Depending on your usage of Audio Player – category selection or graphical album view – the searched album will be pre-opened accordingly.
 
 The search does **not** provide any automated playback of any kind.
