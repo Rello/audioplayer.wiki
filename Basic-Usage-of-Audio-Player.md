@@ -4,10 +4,10 @@ The left navigation hosts the selector for the album view and the dropdown for t
 The right section hosts the display of the audio files dependent on the navigation selection.
 
 ## Navigation / Selection
-- Playlists
+- Playlists (incl. Smart Playlists)
 - Artists
 - Albums
-- Titles
+- Titles (all tracks)
 - Genres
 - Years
 - Folders
