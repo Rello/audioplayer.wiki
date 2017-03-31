@@ -29,6 +29,13 @@ By using the "+" button, a new playlist is created and its name has to be entere
 When a playlist is selected, icons right to its name allow to change the name, sort or delete the list.<br>
 Titles can be added to a playlist from the album view only. Please select the album view; then set the dropdown to playlist; then drag&drop files from the albums to the required playlist. The playlist will raise its counter when the file was dropped.
 
+### Smart Playlists
+- Favorites (tbd)
+- Recently Added (v1.5.0)
+- Recently Played (tbd)
+- Most Played (tbd)
+- Top Rated (tbd)
+
 ## Play Audio Files
 _To be continued …_
 
