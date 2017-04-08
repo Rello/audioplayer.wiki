@@ -25,3 +25,7 @@ After that you have to update the table `*PREFIX*mimetypes` with the newly added
 		"pls": ["audio/x-scpls", "text/plain"],
 		"xspf": ["application/xspf+xml", "text/plain"],
 	}
+
+## Browser Support
+
+_To be continued …_
