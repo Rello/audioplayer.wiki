@@ -1,4 +1,5 @@
-To play all audio formats supported by Audio Player, it can be necessary to add unknown formats to ownCloud/Nextcloud. The formats `.m4a` and `.m4b` were added in ownCloud/Nextcloud 9.1.0.
+To play all audio formats supported by Audio Player, it can be necessary to add unknown formats to ownCloud/Nextcloud. The formats `.m4a` and `.m4b` were added in ownCloud/Nextcloud 9.1.0.  
+Playing the formats supported by Audio Player depends on [the browser](.#browser-support).
 
 ## Add Custom MIME Types
 By default ownCloud/Nextcloud is distributed with `resources/config/mimetypemapping.dist.json`. Do not modify this file, as it will be replaced when ownCloud/Nextcloud is updated. Instead, create your own `config/mimetypemapping.json` file and add your own MIME types.
@@ -27,5 +28,7 @@ After that you have to update the table `*PREFIX*mimetypes` with the newly added
 	}
 
 ## Browser Support
+
+- [FLAC](https://en.wikipedia.org/wiki/FLAC) audio format is supported since [Mozilla Firefox](https://mozilla.org/firefox) 51 and [Google Chrome](https://google.com/chrome/browser) 56.
 
 _To be continued …_
