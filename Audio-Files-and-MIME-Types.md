@@ -1,5 +1,5 @@
 To play all audio formats supported by Audio Player, it can be necessary to add unknown formats to ownCloud/Nextcloud. The formats `.m4a` and `.m4b` were added in ownCloud/Nextcloud 9.1.0.  
-Playing the formats supported by Audio Player depends on [the browser](.#browser-support).
+Playing the formats supported by Audio Player depends on [the browser](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types#browser-support).
 
 ## Add Custom MIME Types
 By default ownCloud/Nextcloud is distributed with `resources/config/mimetypemapping.dist.json`. Do not modify this file, as it will be replaced when ownCloud/Nextcloud is updated. Instead, create your own `config/mimetypemapping.json` file and add your own MIME types.
