@@ -33,8 +33,6 @@ Titles can be added to a playlist from the album view only. Please select the al
 - Favorites (tbd)
 - Recently Added (v1.5.0)
 - Recently Played (tbd)
-- Most Played (tbd)
-- Top Rated (tbd)
 
 ## Play Audio Files
 _To be continued …_
