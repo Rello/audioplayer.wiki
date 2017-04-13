@@ -5,11 +5,12 @@ To do this, please click the gear icon in the left lower corner of the Apps page
 
 ## Known Issues
 1. Audio Player does not work or may not work correctly if one of the following apps activated:  
-  * [MP3 Player](https://github.com/libasys/audios)
+   * [MP3 Player](https://github.com/libasys/audios)
+   * [Music](https://github.com/owncloud/music)
 2. Audio Player does not work or may not work correctly with the following browsers:
-  * Microsoft Internet Explorer
-  * Microsoft Edge
-  * Opera
+   * Microsoft Internet Explorer
+   * Microsoft Edge
+   * Opera
 3. Mobile browsers may be restricted in functionality and handling.
 4. Due to performance limitations of the interface, the following types of external storage are not recommended:
-  * WebDAV
+   * WebDAV
