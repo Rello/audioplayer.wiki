@@ -32,6 +32,6 @@ After that you have to update the table `*PREFIX*mimetypes` with the newly added
 - [FLAC](https://en.wikipedia.org/wiki/FLAC) audio format is supported since [Mozilla&#160;Firefox](https://mozilla.org/firefox)&#160;51 and [Google&#160;Chrome](https://google.com/chrome/browser)&#160;56.
 - [Samsung&#160;Internet](http://developer.samsung.com/internet) (SamsungBrowser/5.2) does not support FLAC because it based currently on Chrome&#160;51.
 - to evaluate your browser capabilities, go to the personal settings of your cloud and select the Audio Player section. It will show the mime types depending on your current browser
-- in case your browser does not support a mime type which is indexed by Audio Player, the title will be shown in a different font and can not be played
+- in case your browser does not support a mime type which is indexed by Audio Player, the title is still shown, will be highlighted in a different font and can not be played
 
 _To be continued …_
