@@ -14,3 +14,4 @@ To do this, please click the gear icon in the left lower corner of the Apps page
 3. Mobile browsers may be restricted in functionality and handling.
 4. Due to performance limitations of the interface, the following types of external storage are not recommended:
    * WebDAV
+5. Display of metadata in Share Player and correct display of the page do not work if the shared file is excluded from scanning by Audio Player. (See [Specific Media Folder – Exclude Selection](https://github.com/rello/audioplayer/wiki/specific-media-folder#exclude-selection).)
