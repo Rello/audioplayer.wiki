@@ -4,3 +4,6 @@ Cover search and tag editing are nice to have but the major development goes in 
 
 ## Files
 We will not extend the Files app. Neither with a complete player, nor with any features for automated playing of audio files. To tweak the most commonly used standard app needs a lot of tests and potential adjustments with every new server release and restricts the development of the Audio Player app.
+
+***
+![Downloads](https://img.shields.io/github/downloads/rello/audioplayer/total.svg)
