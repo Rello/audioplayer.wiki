@@ -28,8 +28,8 @@ After that you have to update the table `*PREFIX*mimetypes` with the newly added
 
 ## Browser Support
 To evaluate your browser capabilities, go to the personal settings of your cloud and select the Audio Player section. It will show the MIME types depending on your current browser.  
-In case your browser does not support a MIME type which is indexed by Audio Player, the title is still shown, will be highlighted in a different font style and can not be played.  
-Displaying of the embedded cover art – especially in the Share Player – depends on the preview function of the cloud and the graphics capabilities of the server.
+In case your browser does not support a MIME type which is indexed by Audio Player, the title is still shown in playlists, will be highlighted in a different font style and can not be played. On the sharing page you will see a hint about the unsupported MIME type instead of the Share Player.  
+Displaying of the embedded cover art – especially on the sharing page – depends on the preview function of the cloud and the graphics capabilities of the server.
 
 - [FLAC](https://en.wikipedia.org/wiki/FLAC) audio format is supported since [Mozilla&#160;Firefox](https://mozilla.org/firefox)&#160;51 and [Google&#160;Chrome](https://google.com/chrome/browser)&#160;56.
 - [Samsung&#160;Internet](http://developer.samsung.com/internet) (SamsungBrowser/5.4) does not support FLAC because it based currently on Chrome&#160;51.
