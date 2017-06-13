@@ -4,22 +4,22 @@ The left navigation hosts the selector for the album view and the dropdown for t
 The right section hosts the display of the audio files dependent on the navigation selection.
 
 ## Navigation / Selection
-- Playlists (including Smart Playlists)
+- **Playlists** (including Smart Playlists)
   - Default playlist sorting:
     - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
     - Own playlists: manual sort order
-- Artists
+- **Artists**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
-- Albums
+- **Albums**
   - Default playlist sorting: `Disc` –> `Track`
-- Titles (all tracks)
+- **Titles** (all tracks)
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
-- Genres
+- **Genres**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
-- Composers (tbd)
-- Years
+- **Composers** (tbd)
+- **Years**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
-- Folders
+- **Folders**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
 
 _To be continued …_
@@ -41,13 +41,13 @@ Titles can be added to a custom playlist either from the graphical album view or
 
 ### Smart Playlists
 The Smart Playlists – except the _favorites_ – each contain 25 entries.
-- Favorites
+- **Favorites**
   - Default playlist sorting: `Title` in ascending order
-- Recently Added
+- **Recently Added**
   - Default playlist sorting: `file_id` in descending order
-- Recently Played
+- **Recently Played**
   - Default playlist sorting: `timestamp` in descending order
-- Most Played
+- **Most Played**
   - Default playlist sorting: `play count` in descending order
 
 ## Play Audio Files
