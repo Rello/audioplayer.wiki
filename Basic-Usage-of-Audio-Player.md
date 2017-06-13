@@ -5,13 +5,22 @@ The right section hosts the display of the audio files dependent on the navigati
 
 ## Navigation / Selection
 - Playlists (including Smart Playlists)
+  - Default playlist sorting:
+    - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
+    - Own playlists: manual sort order
 - Artists
+  - Default playlist sorting: `Album` –> `Disc` –> `Track`
 - Albums
+  - Default playlist sorting: `Disc` –> `Track`
 - Titles (all tracks)
+  - Default playlist sorting: `Album` –> `Disc` –> `Track`
 - Genres
+  - Default playlist sorting: `Album` –> `Disc` –> `Track`
 - Composers (tbd)
 - Years
+  - Default playlist sorting: `Album` –> `Disc` –> `Track`
 - Folders
+  - Default playlist sorting: `Album` –> `Disc` –> `Track`
 
 _To be continued …_
 
@@ -33,9 +42,13 @@ Titles can be added to a custom playlist either from the graphical album view or
 ### Smart Playlists
 The Smart Playlists – except the _favorites_ – each contain 25 entries.
 - Favorites
+  - Default playlist sorting: `Title` in ascending order
 - Recently Added
+  - Default playlist sorting: `file_id` in descending order
 - Recently Played
+  - Default playlist sorting: `timestamp` in descending order
 - Most Played
+  - Default playlist sorting: `play count` in descending order
 
 ## Play Audio Files
 _To be continued …_
