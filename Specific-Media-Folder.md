@@ -8,7 +8,7 @@ Here, a single folder can be specified for indexing.
 To exclude a folder, you have to create a `.noaudio` file (empty file with just that name; no other ending) inside that folder. This is also necessary in subfolders, to exclude them.
 
 ### Hints
-- The file can be created via the "+" button of the files application. Please take care that the default ending of `.txt` is removed during the creation.
+- The file can be created via the `+` button of the files application. Please take care that the default ending of `.txt` is removed during the creation.
 - Per default, these kind of files are hidden in the files application. They can be shown by enabling the checkbox within the settings of the Files app (please click the gear icon in the left lower corner of Files).
 
 ## External Storage
