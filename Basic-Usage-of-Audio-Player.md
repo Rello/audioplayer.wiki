@@ -7,7 +7,7 @@ The right section hosts the display of the audio files dependent on the navigati
 - **Playlists** (including Smart Playlists)
   - Default playlist sorting:
     - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
-    - Own playlists: manual sort order
+    - Standard playlists: manual sort order
 - **Artists**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
 - **Albums**
@@ -34,11 +34,6 @@ _To be continued …_
 _To be continued …_
 
 ## Playlists
-To create, edit, or delete a playlist, change the navigation dropdown to "Playlists".<br>
-By using the "+" button, a new playlist is created and its name has to be entered.<br>
-When a playlist is selected, icons right to its name allow to change the name, sort or delete the list.<br>
-Titles can be added to a custom playlist either from the graphical album view or from Smart Playlists. Please select the album view, then set the dropdown to playlist or select a playlist from the selection in the sidebar. Then drag and drop files from the list to the required playlist. The playlist will raise its counter when the file was dropped.
-
 ### Smart Playlists
 The Smart Playlists – except the _favorites_ – each contain 25 entries.
 - **Favorites**
@@ -49,6 +44,12 @@ The Smart Playlists – except the _favorites_ – each contain 25 entries.
   - Default playlist sorting: `timestamp` in descending order
 - **Most Played**
   - Default playlist sorting: `play count` in descending order
+
+### Standard Playlists
+To create, edit, or delete a standard playlist, change the navigation dropdown to "Playlists".<br>
+By using the "+" button, a new playlist is created and its name has to be entered.<br>
+When a standard playlist is selected, icons right to its name allow to change the name, sort or delete the list.<br>
+Titles can be added to a standard playlist either from the graphical album view or from Smart Playlists. Please select the album view, then set the dropdown to playlist or select a playlist from the selection in the sidebar. Then drag and drop files from the list to the required standard playlist. The playlist will raise its counter when the file was dropped.
 
 ## Play Audio Files
 _To be continued …_
