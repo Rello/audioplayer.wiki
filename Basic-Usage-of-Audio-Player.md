@@ -5,9 +5,12 @@ The right section hosts the display of the audio files dependent on the navigati
 
 ## Navigation / Selection
 - **Playlists** (including Smart Playlists)
-  - Default playlist sorting:
+  - Entries in playlist:
+    - Standard playlists: unlimited
     - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
+  - Default playlist sorting:
     - Standard playlists: manual sort order
+    - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
 - **Artists**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
 - **Albums**
@@ -34,22 +37,26 @@ _To be continued …_
 _To be continued …_
 
 ## Playlists
-### Smart Playlists
-The Smart Playlists – except the _favorites_ – each contain 25 entries.
-- **Favorites**
-  - Default playlist sorting: `Title` in ascending order
-- **Recently Added**
-  - Default playlist sorting: `file_id` in descending order
-- **Recently Played**
-  - Default playlist sorting: `timestamp` in descending order
-- **Most Played**
-  - Default playlist sorting: `play count` in descending order
-
 ### Standard Playlists
 To create, edit, or delete a standard playlist, change the navigation dropdown to "Playlists".<br>
 By using the "+" button, a new playlist is created and its name has to be entered.<br>
 When a standard playlist is selected, icons right to its name allow to change the name, sort or delete the list.<br>
 Titles can be added to a standard playlist either from the graphical album view or from Smart Playlists. Please select the album view, then set the dropdown to playlist or select a playlist from the selection in the sidebar. Then drag and drop files from the list to the required standard playlist. The playlist will raise its counter when the file was dropped.
+
+### Smart Playlists
+Smart Playlists are created automatically. You can also add entries to the _Favorites_ in the Files app.
+- **Favorites**
+  - Entries in playlist: number of favorites
+  - Default playlist sorting: `Title` in ascending order
+- **Recently Added**
+  - Entries in playlist: 25 (planned: 100)
+  - Default playlist sorting: `file_id` in descending order
+- **Recently Played**
+  - Entries in playlist: 25 (planned: 50)
+  - Default playlist sorting: `timestamp` in descending order
+- **Most Played**
+  - Entries in playlist: 25
+  - Default playlist sorting: `play count` in descending order
 
 ## Play Audio Files
 _To be continued …_
