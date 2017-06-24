@@ -13,10 +13,13 @@ The right section hosts the display of the audio files dependent on the navigati
     - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
 - **Artists**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
+  - Special feature: number of albums of the selected artist in the table header
 - **Albums**
   - Default playlist sorting: `Disc` –> `Track`
-- **Titles** (all tracks)
+  - Special feature: `DISCNUMBER` and `TRACKNUMBER` of the selected album as separate table column
+- **Titles**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
+  - Special feature: all tracks of the music library in one playlist
 - **Genres**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
 - **Composers** (tbd)
@@ -24,8 +27,6 @@ The right section hosts the display of the audio files dependent on the navigati
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
 - **Folders**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
-
-_To be continued …_
 
 ## Create Music Library
 _To be continued …_
@@ -38,7 +39,7 @@ _To be continued …_
 
 ## Playlists
 ### Standard Playlists
-To create, edit, or delete a standard playlist, change the navigation dropdown to "Playlists".<br>
+To create, edit, or delete a standard playlist, change the navigation dropdown to `Playlists`.<br>
 By using the "+" button, a new playlist is created and its name has to be entered.<br>
 When a standard playlist is selected, icons right to its name allow to change the name, sort or delete the list.<br>
 Titles can be added to a standard playlist either from the graphical album view or from Smart Playlists. Please select the album view, then set the dropdown to playlist or select a playlist from the selection in the sidebar. Then drag and drop files from the list to the required standard playlist. The playlist will raise its counter when the file was dropped.
