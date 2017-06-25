@@ -13,10 +13,10 @@ The right section hosts the display of the audio files dependent on the navigati
     - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
 - **Artists**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
-  - Special feature: number of albums of the selected artist in the table header
+  - Special feature: if more than one album, the number of albums of the selected artist in the table header
 - **Albums**
   - Default playlist sorting: `Disc` –> `Track`
-  - Special feature: `DISCNUMBER` and `TRACKNUMBER` of the selected album as separate table column
+  - Special feature: `DISCNUMBER` and `TRACKNUMBER` of the selected album as a special table column
 - **Titles**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
   - Special feature: all tracks of the music library in one playlist
@@ -50,10 +50,10 @@ Smart Playlists are created automatically. You can also add entries to the _Favo
   - Entries in playlist: number of favorites
   - Default playlist sorting: `Title` in ascending order
 - **Recently Added**
-  - Entries in playlist: 25 (planned: 100)
+  - Entries in playlist: 100
   - Default playlist sorting: `file_id` in descending order
 - **Recently Played**
-  - Entries in playlist: 25 (planned: 50)
+  - Entries in playlist: 50
   - Default playlist sorting: `timestamp` in descending order
 - **Most Played**
   - Entries in playlist: 25
