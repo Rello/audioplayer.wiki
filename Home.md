@@ -10,7 +10,7 @@
 - [Audio Files and MIME Types](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types)
 - [Installation Instructions](https://github.com/rello/audioplayer/wiki/installation-instructions)
 - [OCC Command-Line](https://github.com/rello/audioplayer/wiki/occ-command-line)
-- [External Storage](https://github.com/Rello/audioplayer/wiki/External-storage)
+- [External Storage](https://github.com/rello/audioplayer/wiki/external-storage)
 
 ## Discussion
 You may talk about Audio Player in the appropriate [Nextcloud forum](https://help.nextcloud.com/c/apps/audioplayer "audioplayer - Nextcloud community").
