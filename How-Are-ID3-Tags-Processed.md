@@ -25,5 +25,4 @@ During the display of the album cover art view, the following logic applies:
 ## Cover Art
 * The cover from the folder of the audio file is searched in the following sequence:<br>
 `cover.jpg` –> `cover.png` –> `folder.jpg` –> `folder.png`
-
 * If no folder image is found, ID3 tags are searched for included cover arts.
