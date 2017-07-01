@@ -11,4 +11,4 @@ In these cases, it is advised to install the alternative `libsmbclient-php`.
 * Source: https://github.com/eduardok/libsmbclient-php
 * Install e.g. on Debian: `sudo apt-get install php-smbclient`
 
-Additional information: https://docs.nextcloud.com/server/12/admin_manual/configuration_files/external_storage/smb.html
+Additional information: [Nextcloud Server Administration Manual – SMB/CIFS](https://docs.nextcloud.com/server/12/admin_manual/configuration_files/external_storage/smb.html)
