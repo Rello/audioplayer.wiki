@@ -1,7 +1,4 @@
-Audio Player is best installed via the App Store of [Nextcloud](https://apps.nextcloud.com/app/audioplayer "Audio Player – Nextcloud App Store") or [ownCloud](https://apps.owncloud.com/content/show.php?content=174738 "Audio Player – ownCloud App Store") as well as the [ownCloud Marketplace](https://marketplace.owncloud.com/apps/audioplayer "Audio Player – ownCloud Marketplace") (Beta).
-
-As fresh releases require the "official" review, experimental apps might have to be enabled in the ownCloud store.
-To do this, please click the gear icon in the left lower corner of the Apps page of your cloud.
+Audio Player is best installed via the [Nextcloud App Store](https://apps.nextcloud.com/app/audioplayer "Audio Player – Nextcloud App Store") or the [ownCloud Marketplace](https://marketplace.owncloud.com/apps/audioplayer "Audio Player – ownCloud Marketplace").
 
 ## Known Issues
 1. Audio Player does not work or may not work correctly if one of the following apps activated:  
