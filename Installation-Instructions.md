@@ -1,5 +1,8 @@
 Audio Player is best installed via the [Nextcloud App Store](https://apps.nextcloud.com/app/audioplayer "Audio Player – Nextcloud App Store") or the [ownCloud Marketplace](https://marketplace.owncloud.com/apps/audioplayer "Audio Player – ownCloud Marketplace").
 
+## Manual Installation
+_To be continued …_
+
 ## Known Issues
 1. Audio Player does not work or may not work correctly if one of the following apps activated:  
    * [MP3 Player](https://github.com/libasys/audios)
