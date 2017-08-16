@@ -1,6 +1,6 @@
 ## Main View
-The main view of the Audio Player is divided in 2 main sections:<br>
-The left navigation hosts the selector for the album view and the dropdown for the various category filters.<br>
+n view of the Audio Player is divided in 2 main sections:  
+The left navigation hosts the selector for the album view and the dropdown for the various category filters.  
 The right section hosts the display of the audio files dependent on the navigation selection.
 
 ## Navigation / Selection
@@ -39,9 +39,9 @@ _To be continued …_
 
 ## Playlists
 ### Standard Playlists
-To create, edit, or delete a standard playlist, change the navigation dropdown to `Playlists`.<br>
-By using the "+" button, a new playlist is created and its name has to be entered.<br>
-When a standard playlist is selected, icons right to its name allow to change the name, sort or delete the list.<br>
+To create, edit, or delete a standard playlist, change the navigation dropdown to `Playlists`.  
+By using the "+" button, a new playlist is created and its name has to be entered.  
+When a standard playlist is selected, icons right to its name allow to change the name, sort or delete the list.  
 Titles can be added to a standard playlist either from the graphical album view or from Smart Playlists. Please select the album view, then set the dropdown to playlist or select a playlist from the selection in the sidebar. Then drag and drop files from the list to the required standard playlist. The playlist will raise its counter when the file was dropped.
 
 ### Smart Playlists
@@ -63,12 +63,13 @@ Smart Playlists are created automatically. You can also add entries to the _Favo
 _To be continued …_
 
 ## ID3 Tag Editor
-_To be continued …_
+Tag writing is alpha quality code, needs rewriting, and is generally unsupported.  
+It is highly recommended to use an external editor.
 
 ## Search Integration
-Audio Player is integrated into the standard search of your cloud.<br>
-The search can be initiated from within the Files app and the Audio Player app itself via the default search field (click on the magnifier in the upper right hand corner) and will show the results in the "Search results in other folders" section, starting with "Audio Player - ...".<br>
-The search input is validated against **titles, artists, and albums** within your scanned library.<br>
+Audio Player is integrated into the standard search of your cloud.  
+The search can be initiated from within the Files app and the Audio Player app itself via the default search field (click on the magnifier in the upper right hand corner) and will show the results in the "Search results in other folders" section, starting with "Audio Player - ...".  
+The search input is validated against **titles, artists, and albums** within your scanned library.
 
 Title and album results will both direct you to the corresponding album, pre-opened within Audio Player.
 Artist results will direct you to the artist category selection.
