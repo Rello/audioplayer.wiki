@@ -15,5 +15,4 @@ _To be continued …_
 4. Due to performance limitations of the interface, the following types of external storage are not recommended:
    * WebDAV
 5. Display of metadata in Share Player and correct display of the page do not work if the shared file is not yet scanned or excluded from scanning by Audio Player. (See [Specific Media Folder – Exclude Selection](https://github.com/rello/audioplayer/wiki/specific-media-folder#exclude-selection).)
-6. If a newly sorted playlist is played, it can lead to an incorrect marking of the track being played after navigating in different lists.  
-This affects only the display because the originally started playlist continues to play in the appropriate order.
+6. If a newly sorted playlist is played, it can lead to an incorrect marking of the track being played after navigating in different lists. This affects only the display because the originally started playlist continues to play in the appropriate order.
