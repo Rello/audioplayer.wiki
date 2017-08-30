@@ -32,7 +32,5 @@ In case your browser does not support a MIME type which is indexed by Audio Play
 Displaying of the embedded cover art – especially on the sharing page – depends on the preview function of the cloud and the graphics capabilities of the server.
 
 - [FLAC](https://en.wikipedia.org/wiki/FLAC) audio format is supported since [Mozilla&#160;Firefox](https://mozilla.org/firefox)&#160;51 and [Google&#160;Chrome](https://google.com/chrome/browser)&#160;56.
-- [Samsung&#160;Internet](http://developer.samsung.com/internet) (SamsungBrowser/5.4) does not support FLAC because it based currently on Chrome&#160;51.
+- From version 6.0, [Samsung&#160;Internet](http://developer.samsung.com/internet) (SamsungBrowser) supports FLAC because it’s based on Chrome&#160;56 or higher.
 - Although [Opera Browser](https://www.opera.com/) is not actively supported, FLAC support is enabled since version&#160;43.
-
-_To be continued …_
