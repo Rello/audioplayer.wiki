@@ -38,6 +38,9 @@ _To be continued …_
 _To be continued …_
 
 ## Playlists
+
+Hint: Click or tap the column header to reverse the sort order (except the length).
+
 ### Standard Playlists
 To create, edit, or delete a standard playlist, change the navigation dropdown to `Playlists`.  
 By using the "+" button, a new playlist is created and its name has to be entered.  
