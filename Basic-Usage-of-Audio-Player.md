@@ -63,6 +63,19 @@ Smart Playlists are created automatically. You can also add entries to the _Favo
   - Default playlist sorting: `play count` in descending order
 
 ## Play Audio Files
+
+_To be continued …_
+
+### Supported Audio Formats
+- FLAC
+- MP3
+- MP4
+- Ogg Vorbis
+- Opus
+- Waveform Audio
+
+### Supported Playlist Formats
+
 _To be continued …_
 
 ## ID3 Tag Editor
