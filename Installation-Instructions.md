@@ -4,11 +4,11 @@ Go to the Apps page of your cloud, select the Multimedia category, and enable th
 ## Manual Installation
 ### Installing from Git
 
-- On command-line (CLI) of your cloud go to the `/apps` folder and enter the following command:  
+- On command-line (CLI) of your cloud go to the `/apps` folder and enter the command:  
   `git clone https://github.com/rello/audioplayer.git`
-- Activate the Audio Player app on the Apps page of your cloud or enter the following command:  
+- Activate the Audio Player app on the Apps page of your cloud or enter the command:  
   `./occ app:enable [-g|--groups GROUPS] audioplayer`
-- To update the app to the latest development build go to the `/apps/audioplayer` folder and enter the following command:  
+- To update the app to the latest development build go to the `/apps/audioplayer` folder and enter the command:  
   `git pull --rebase origin master` followed by the command:  
   `./occ upgrade` in the root of your cloud.
 
