@@ -7,23 +7,21 @@ After that you have to update the table `*PREFIX*mimetypes` with the newly added
 
 ## Content of `mimetypemapping.json`
 	{
-		…
 		"flac": ["audio/flac"],
 		"m4a": ["audio/mp4"],
 		"m4b": ["audio/mp4"],
 		"mp3": ["audio/mpeg"],
 		"ogg": ["audio/ogg"],
 		"opus": ["audio/ogg"],
-		"wav": ["audio/wav"],
+		"wav": ["audio/wav"]
 	}
 
 ## Not yet supported by Audio Player
 	{
-		…
 		"m3u": ["audio/mpegurl", "text/plain"],
 		"m3u8": ["audio/mpegurl", "text/plain"],
 		"pls": ["audio/x-scpls", "text/plain"],
-		"xspf": ["application/xspf+xml", "text/plain"],
+		"xspf": ["application/xspf+xml", "text/plain"]
 	}
 
 ## Browser Support
