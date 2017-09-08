@@ -1,6 +1,21 @@
-Audio Player is best installed via the [Nextcloud App Store](https://apps.nextcloud.com/app/audioplayer "Audio Player – Nextcloud App Store") or the [ownCloud Marketplace](https://marketplace.owncloud.com/apps/audioplayer "Audio Player – ownCloud Marketplace").
+**Audio Player** is best installed via the [Nextcloud App Store](https://apps.nextcloud.com/app/audioplayer "Audio Player – Nextcloud App Store") or the [ownCloud Marketplace](https://marketplace.owncloud.com/apps/audioplayer "Audio Player – ownCloud Marketplace").  
+Go to the Apps page of your cloud, select the Multimedia category, and enable the **Audio Player** app.
 
 ## Manual Installation
+### Installing from Git
+
+- On command-line (CLI) of your cloud go to the `/apps` folder and enter the following command:  
+  `git clone https://github.com/rello/audioplayer.git`
+- Activate the Audio Player app on the Apps page of your cloud or enter the following command:  
+  `./occ app:enable [-g|--groups GROUPS] audioplayer`
+- To update the app to the latest development build go to the `/apps/audioplayer` folder and enter the following command:  
+  `git pull --rebase origin master` followed by the command:  
+  `./occ upgrade` in the root of your cloud.
+
+_To be continued …_
+
+### Installing from Archive
+
 _To be continued …_
 
 ## Known Issues
