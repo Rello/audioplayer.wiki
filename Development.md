@@ -7,5 +7,3 @@ We will not extend the Files app. Neither with a complete player, nor with any f
 
 ## EOL
 With Audio Player we support only maintained versions of Nextcloud and ownCloud. After the _end-of-life_ of a cloud version we drop their support for security reasons.
-***
-![Downloads](https://img.shields.io/github/downloads/rello/audioplayer/total.svg)
