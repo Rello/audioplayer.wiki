@@ -62,6 +62,11 @@ Smart Playlists are created automatically. You can also add entries to the _Favo
   - Entries in playlist: 25
   - Default playlist sorting: `play count` in descending order
 
+### Playlist Files
+#### Streaming
+
+_To be continued …_
+
 ## Play Audio Files
 
 _To be continued …_
