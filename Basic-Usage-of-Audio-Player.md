@@ -6,11 +6,11 @@ The right section hosts the display of the audio files dependent on the navigati
 ## Navigation / Selection
 - **Playlists** (including Smart Playlists)
   - Entries in playlist:
+    - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
     - Standard playlists: unlimited
-    - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
   - Default playlist sorting:
-    - Standard playlists: manual sort order
     - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
+    - Standard playlists: manual sort order
 - **Artists**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
   - Special feature: if more than one album, the number of albums of the selected artist in the table header
@@ -39,13 +39,7 @@ _To be continued …_
 
 ## Playlists
 
-Hint: Click or tap the column header to reverse the sort order (except the length).
-
-### Standard Playlists
-To create, edit, or delete a standard playlist, change the navigation dropdown to `Playlists`.  
-By using the "+" button, a new playlist is created and its name has to be entered.  
-When a standard playlist is selected, icons right to its name allow to change the name, sort or delete the list.  
-Titles can be added to a standard playlist either from the graphical album view or from Smart Playlists. Please select the album view, then set the dropdown to playlist or select a playlist from the selection in the sidebar. Then drag and drop files from the list to the required standard playlist. The playlist will raise its counter when the file was dropped.
+**Hint:** Click or tap the column header to reverse the sort order (except the length).
 
 ### Smart Playlists
 Smart Playlists are created automatically. You can also add entries to the _Favorites_ in the Files app.
@@ -63,9 +57,17 @@ Smart Playlists are created automatically. You can also add entries to the _Favo
   - Default playlist sorting: `play count` in descending order
 
 ### Playlist Files
-#### Streaming
+#### Stream URLs
+
+Playlist files with _stream URLs_ contain streaming audio of Internet radio. The URL must end with an extension of a registered MIME type (`.mp3`, `.ogg`).
 
 _To be continued …_
+
+### Standard Playlists
+To create, edit, or delete a standard playlist, change the navigation dropdown to `Playlists`.  
+By using the "+" button, a new playlist is created and its name has to be entered.  
+When a standard playlist is selected, icons right to its name allow to change the name, sort or delete the list.  
+Titles can be added to a standard playlist either from the graphical album view or from Smart Playlists. Please select the album view, then set the dropdown to playlist or select a playlist from the selection in the sidebar. Then drag and drop files from the list to the required standard playlist. The playlist will raise its counter when the file was dropped.
 
 ## Play Audio Files
 
