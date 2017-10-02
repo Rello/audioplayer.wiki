@@ -1,5 +1,5 @@
 ## Main View
-n view of the Audio Player is divided in 2 main sections:  
+The main view of the Audio Player is divided in 2 main sections:  
 The left navigation hosts the selector for the album view and the dropdown for the various category filters.  
 The right section hosts the display of the audio files dependent on the navigation selection.
 
