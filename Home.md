@@ -8,7 +8,7 @@
 
 ## Admin Documentation
 - [Audio Files and MIME Types](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types)
-- [Installation Instructions](https://github.com/rello/audioplayer/wiki/installation-instructions) (including Known Issues)
+- [Installation Instructions](https://github.com/rello/audioplayer/wiki/installation-instructions) (including [Known Issues](https://github.com/rello/audioplayer/wiki/installation-instructions#known-issues))
 - [OCC Command-Line](https://github.com/rello/audioplayer/wiki/occ-command-line)
 - [External Storage](https://github.com/rello/audioplayer/wiki/external-storage)
 
