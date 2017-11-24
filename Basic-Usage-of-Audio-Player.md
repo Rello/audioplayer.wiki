@@ -1,6 +1,5 @@
-## Main View
-The Audio Player is divided in 2 main sections:  
-The left-handed sidebar hosts the selector for the album view at the top, the dropdown for the various category filters among them, and the settings at the lower edge.  
+The Audio Player is divided in two main sections:  
+The hideable sidebar hosts the selector for the album view at the top, the dropdown for the various category filters among them, and the settings at the lower edge.  
 The main view hosts the display of the audio files dependent on the navigation selection and the soundbar with the player above.
 
 ## Navigation / Selection
