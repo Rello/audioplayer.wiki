@@ -1,7 +1,7 @@
 ## Main View
-The main view of the Audio Player is divided in 2 main sections:  
-The left navigation hosts the selector for the album view and the dropdown for the various category filters.  
-The right section hosts the display of the audio files dependent on the navigation selection.
+The Audio Player is divided in 2 main sections:  
+The left-handed sidebar hosts the selector for the album view at the top, the dropdown for the various category filters among them, and the settings at the lower edge.  
+The main view hosts the display of the audio files dependent on the navigation selection and the soundbar with the player above.
 
 ## Navigation / Selection
 - **Playlists** (including Smart Playlists)
@@ -82,8 +82,8 @@ _To be continued …_
 - Waveform Audio
 
 ### Supported Playlist Formats
-
-_To be continued …_
+- M3U
+- PLS
 
 ## ID3 Tag Editor
 Tag writing is alpha quality code, needs rewriting, and is generally unsupported.  
