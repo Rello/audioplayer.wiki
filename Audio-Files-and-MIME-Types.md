@@ -1,9 +1,14 @@
-To play all audio formats supported by Audio Player, it can be necessary to add unknown formats to Nextcloud and ownCloud. Playing the formats supported by Audio Player depends on [the browser](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types#browser-support).
+To process all audio formats supported by Audio Player, it can be necessary to add unknown formats to Nextcloud and ownCloud, in case they are not included in the current version yet.<br> 
+Playing the formats supported by Audio Player depends on [the browser](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types#browser-support).
 
 ## Add Custom MIME Types
-By default Nextcloud and ownCloud are distributed with `resources/config/mimetypemapping.dist.json`. Do not modify this file, as it will be replaced when Nextcloud or ownCloud is updated. Instead, create your own `config/mimetypemapping.json` file and add your own MIME types.
+By default Nextcloud and ownCloud are distributed with `resources/config/mimetypemapping.dist.json`. _Do not_ modify this file, as it will be replaced when Nextcloud or ownCloud is updated.
 
-After that you have to update the table `*PREFIX*mimetypes` with the newly added MIME types and correct the file mappings in the table `*PREFIX*filecache` with occ command `./occ maintenance:mimetype:update-db --repair-filecache` as well as the `core/js/mimetypelist.js` with command `./occ maintenance:mimetype:update-js`.
+Create a `config/mimetypemapping.json` file and add your required MIME types.
+
+After that some internal tables need to be updated with the following occ commands:
+* `./occ maintenance:mimetype:update-db --repair-filecache` 
+* `./occ maintenance:mimetype:update-js`.
 
 ## Content of `mimetypemapping.json`
 	{
