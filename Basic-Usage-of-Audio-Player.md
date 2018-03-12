@@ -13,6 +13,9 @@ The main view hosts the display of the audio files dependent on the navigation s
 - **Artists**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
   - Special feature: if more than one album, the number of albums of the selected artist in the table header
+- **Album Artists**
+  - Default playlist sorting: `Album` –> `Disc` –> `Track`
+  - Special feature: albums of an album artist counted instead of tracks
 - **Albums**
   - Default playlist sorting: `Disc` –> `Track`
   - Special feature: `DISCNUMBER` and `TRACKNUMBER` of the selected album as a special table column
@@ -21,7 +24,6 @@ The main view hosts the display of the audio files dependent on the navigation s
   - Special feature: all tracks of the music library in one playlist
 - **Genres**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
-- **Composers** (tbd)
 - **Years**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
 - **Folders**
