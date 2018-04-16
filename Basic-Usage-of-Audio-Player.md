@@ -1,6 +1,7 @@
-The Audio Player is divided in two main sections:  
-The hideable sidebar hosts the selector for the album view at the top, the dropdown for the various category filters among them, and the settings at the lower edge.  
-The main view hosts the display of the audio files dependent on the navigation selection and the soundbar with the player above.
+The Audio Player is divided in three main sections:  
+The hideable navigation on the left hosts the selector for the graphical view at the top, the dropdown for the various category filters among them, and the settings at the lower edge.  
+The main view hosts the display of the audio files dependent on the navigation selection and the soundbar with the player above.  
+The hideable sidebar on the right hosts the metadata tab, the ID3 editor tab (separate app in development), and the playlists tab as well as the cover, the full file path, and the cklickable favorites star.
 
 ## Navigation / Selection
 - **Playlists** (including Smart Playlists)
