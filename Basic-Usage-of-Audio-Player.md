@@ -3,6 +3,8 @@ The hideable navigation on the left hosts the selector for the graphical view at
 The main view hosts the display of the audio files dependent on the navigation selection and the soundbar with the player above.  
 The hideable sidebar on the right hosts the metadata tab, the ID3 editor tab (separate app in development), and the playlists tab as well as the cover, the full file path, and the cklickable favorites star.
 
+---
+
 ## Navigation / Selection
 - **Playlists** (including Smart Playlists)
   - Entries in playlist:
@@ -30,14 +32,37 @@ The hideable sidebar on the right hosts the metadata tab, the ID3 editor tab (se
 - **Folders**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
 
+---
+
+## Sidebar
+
+### Metadata
+_To be continued …_
+
+### Lyrics
+_To be continued …_
+
+### [ID3 Editor](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#id3-tag-editor)
+
+### Playlists
+_To be continued …_
+
+---
+
 ## Create Music Library
 _To be continued …_
+
+---
 
 ## Scan for New Audio Files
 _To be continued …_
 
+---
+
 ## Reset Music Library
 _To be continued …_
+
+---
 
 ## Playlists
 
@@ -71,6 +96,8 @@ By using the "+" button, a new playlist is created and its name has to be entere
 When a standard playlist is selected, icons right to its name allow to change the name, sort or delete the list.  
 Titles can be added to a standard playlist either from the graphical album view or from Smart Playlists. Please select the album view, then set the dropdown to playlist or select a playlist from the selection in the sidebar. Then drag and drop files from the list to the required standard playlist. The playlist will raise its counter when the file was dropped.
 
+---
+
 ## Play Audio Files
 
 _To be continued …_
@@ -87,9 +114,13 @@ _To be continued …_
 - M3U
 - PLS
 
+---
+
 ## ID3 Tag Editor
-Tag writing is alpha quality code, needs rewriting, and is generally unsupported.  
+The ID3 tag editor was outsourced from the main app into the separate [Audio Player Editor](https://github.com/rello/audioplayer_editor) app for later development. At this time there is no release of the editor available.
 It is highly recommended to use an external editor.
+
+---
 
 ## Search Integration
 Audio Player is integrated into the standard search of your cloud.  
