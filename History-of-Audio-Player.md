@@ -8,7 +8,7 @@
 <img src="https://raw.githubusercontent.com/rello/audioplayer/5899760e7b8a39ebd58a09ceb9f99de73fdd8a9a/screenshots/audioplayer_main.png" alt="Audio Player 1.2.1 Main" width="400" height="267" title="Audio Player 1.2.1 Main">     <img src="https://raw.githubusercontent.com/Rello/audioplayer/5899760e7b8a39ebd58a09ceb9f99de73fdd8a9a/screenshots/audioplayer_lists.png" alt="Audio Player 1.2.1 Navigation" width="180" height="238" title="Audio Player 1.2.1 Navigation">
 
 ## 2.0.0 – 2017-05-24
-<img src="https://raw.githubusercontent.com/rello/audioplayer/0ebd11046d4efac4930863b43c76b3d43b8233e1/screenshots/audioplayer_main.png" alt="Audio Player 2.0.0 Main" width="600" height="334" title="Audio Player 2.0.0 Main">
+<img src="https://raw.githubusercontent.com/rello/audioplayer/0ebd11046d4efac4930863b43c76b3d43b8233e1/screenshots/audioplayer_main.png" alt="Audio Player 2.0.0 Main" width="600" title="Audio Player 2.0.0 Main">
 
 ## 2.3.0 – 2018-04-28
-<img src="https://raw.githubusercontent.com/rello/audioplayer/master/screenshots/audioplayer_main.png" alt="Audio Player 2.3.0 Main" width="600" height="334" title="Audio Player 2.3.0 Main">
+<img src="https://raw.githubusercontent.com/rello/audioplayer/master/screenshots/audioplayer_main.png" alt="Audio Player 2.3.0 Main" width="800" title="Audio Player 2.3.0 Main">
