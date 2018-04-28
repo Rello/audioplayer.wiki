@@ -1,15 +1,19 @@
 The scanner is processing the [ID3v2](http://id3.org/) information in UTF-8 of an audio file.
 The following fields are extracted:
-* Album
-* Genre
-* Year
-* Artist
-* Album Artist / Band
-* Title
-* Track Number
-* Bitrate (kBit/s)
-* Attached Picture (covers)
-* Length (milliseconds)
+- Title
+- Subtitle
+- Artist
+- Album Artist
+- Composer
+- Album
+- Genre
+- Year
+- Disc Number
+- Track Number
+- Bitrate (kBit/s)
+- Attached Picture (covers)
+- <abbr title="International Standard Recording Code">ISRC</abbr><sup>[[1](https://en.wikipedia.org/wiki/International_Standard_Recording_Code)][[2](http://isrc.ifpi.org)]</sup>
+- Copyright
 
 ## What is the Album Artist?
 During the scan the following logic is stored in the database:
