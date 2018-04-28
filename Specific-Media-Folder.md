@@ -1,7 +1,7 @@
 Per default, the whole user folder is searched for available MIME types and all audio files are indexed within Audio Player.
 
 ## Include Selection
-To specify a dedicated folder of audio files, please go to the settings, located in the hideable navigation bar on the left. In folder selection, a single folder for indexing can be specified.  
+To specify a dedicated folder of audio files, please go to the settings, located in the hideable navigation on the left. In folder selection, a single folder for indexing can be specified.  
 It is also possible to re-select the root folder to have all folders in your cloud searched by Audio Player for supported audio files. To do this, select the home icon in folder selection.
 
 ## Exclude Selection
