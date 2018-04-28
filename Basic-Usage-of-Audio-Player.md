@@ -1,7 +1,7 @@
 The Audio Player is divided in three main sections:  
-The hideable navigation on the left hosts the selector for the graphical view at the top, the dropdown for the various category filters among them, and the settings at the lower edge.  
-The main view hosts the display of the audio files dependent on the navigation selection and the soundbar with the player above.  
-The hideable sidebar on the right hosts the metadata tab, the ID3 editor tab (separate app in development), and the playlists tab as well as the cover, the full file path, and the cklickable favorites star.
+- The hideable [navigation](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#navigation--selection) on the left hosts the selector for the graphical view at the top, the dropdown for the various category filters among them, and the settings at the lower edge.
+- The main view hosts the display of the audio files dependent on the navigation selection and the soundbar with the player above.
+- The hideable [sidebar](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#sidebar) on the right hosts the metadata tab, the ID3 editor tab (separate app in development), and the playlists tab as well as the cover, the full file path, and the cklickable favorites star. A future extension, for example, will be the lyrics tab.
 
 ---
 
@@ -35,12 +35,30 @@ The hideable sidebar on the right hosts the metadata tab, the ID3 editor tab (se
 ---
 
 ## Sidebar
+To open the sidebar with additional information and actions about a track, move to the end of the line of the corresponding track in the playlist and click on the three dots. Instead of the overflow menu in the file application, the sidebar with the cover art and the tabs opens on the right side.
 
 ### Metadata
-_To be continued …_
+The following metadata tags are listed (empty tags are hidden):
+
+- `Picture`
+- `Title`
+- `Subtitle`
+- `Artist`
+- `Album Artist`
+- `Composer`
+- `Album`
+- `Genre`
+- `Year`
+- `Disc`
+- `Track`
+- `Length`
+- `Bitrate`
+- `MIME type`
+- `ISRC`
+- `Copyright`
 
 ### Lyrics
-_To be continued …_
+_To be developed …_
 
 ### [ID3 Editor](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#id3-tag-editor)
 
