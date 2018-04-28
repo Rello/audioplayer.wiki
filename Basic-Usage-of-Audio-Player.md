@@ -136,7 +136,7 @@ _To be continued …_
 
 ## ID3 Tag Editor
 The ID3 tag editor was outsourced from the main app into the separate [Audio Player Editor](https://github.com/rello/audioplayer_editor) app for later development. At this time there is no release of the editor available.
-It is highly recommended to use an external editor.
+It is highly recommended to use an external editor, for example [Mp3tag](https://www.mp3tag.de).
 
 ---
 
