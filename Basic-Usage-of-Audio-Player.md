@@ -38,7 +38,7 @@ The Audio Player is divided in three main sections:
 To open the sidebar with additional information and actions about a track, move to the end of the line of the corresponding track in the playlist and click on the three dots. Instead of the overflow menu in the file application, the sidebar with the cover art and the tabs opens on the right side.
 
 ### Metadata
-The following metadata tags are listed (empty tags are hidden):
+The following tags are listed on the metadata tab (empty tags are hidden):
 
 - `Picture`
 - `Title`
@@ -63,7 +63,8 @@ _To be developed …_
 ### [ID3 Editor](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#id3-tag-editor)
 
 ### Playlists
-_To be continued …_
+The playlists tab lists all the [Standard Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#standard-playlists) that contain the selected track. Click on the trashcan to remove the entry from the respective list. It is currently **not** possible to remove more than one track from a playlist at a time.  
+"No playlist entry" indicates that the selected track is not an entry in any Standard Playlist.
 
 ---
 
