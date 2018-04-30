@@ -35,7 +35,7 @@ The Audio Player is divided in three main sections:
 ---
 
 ## Sidebar
-To open the sidebar with additional information and actions about a track, move to the end of the line of the corresponding track in the playlist and click on the three dots. Instead of the overflow menu in the file application, the sidebar with the cover art and the tabs opens on the right side.
+To open the sidebar with additional information and actions about a track, move to the end of the line of the corresponding track in the playlist and click on the three dots. Instead of the overflow menu in the Files app, the sidebar with the cover art and the tabs opens on the right side.
 
 ### Metadata
 The following tags are listed on the metadata tab (empty tags are hidden):
