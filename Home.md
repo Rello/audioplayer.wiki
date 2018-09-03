@@ -5,6 +5,7 @@
 - [Cyrillic Symbol Handling](https://github.com/rello/audioplayer/wiki/cyrillic-symbol-handling)
 - [How Are ID3 Tags Processed](https://github.com/rello/audioplayer/wiki/how-are-id3-tags-processed) (including Cover Art)
 - [Specific Media Folder](https://github.com/rello/audioplayer/wiki/specific-media-folder) (including External Storage)
+- [SONOS Playback](https://github.com/rello/audioplayer/wiki/SONOS)
 
 ## Admin Documentation
 - [Audio Files and MIME Types](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types)
