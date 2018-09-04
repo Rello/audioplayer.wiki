@@ -15,10 +15,21 @@
 * SONOS will play all audio on its own
 
 ***
-### Setup
+## Setup
 * Requirement: SOAP for PHP needs to be installed `sudo apt-get install php7.0-soap`
 * Nextcloud => Settings => Personal => Audio Player
 * The controller name needs to be entered
-* The SMB path to the audio files needs to be entered. This needs to be the location of the folder which is linked in `External Storag`e 
+* The SMB path to the audio files needs to be entered. This needs to be the location of the folder which is linked in `External Storage`
 
-example:
+example:<br>
+* all files are located at `qnap/Multimedia/iTunes/Music/`
+* Nextcloud `External Storage` is set up to this path with the folder name `Party`
+* Nextcloud files app shows your music as e.g. `/Party/Album1/1.mp3`
+* => the input path needs to be `qnap/Multimedia/iTunes/Music/`
+
+***
+## Problem Analysis
+* reopen personal settings and verify that the controller & path is saved
+* within Audio Player, select open the sidebar for a file via "…"
+* Select the SONOS tabview (only visible when in SONOS mode)
+* verify the shown `combined link` if the path is correct
