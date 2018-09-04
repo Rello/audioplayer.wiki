@@ -1,4 +1,5 @@
-# Audio Player includes SONOS playback as of v.2.4
+# Audio Player includes SONOS playback 
+(as of v.2.4)
 
 ***
 
