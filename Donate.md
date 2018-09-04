@@ -1,6 +1,6 @@
 **Do you like Audio Player?**
 
-A little motivation for drinks or so will keep the ideas flowing and the releases growing. :-)
+A little motivation for drinks or so will keep the ideas flowing and the releases growing :-)
 <br>Thank you for your support, ideas, and feature requests …
 
 ## Bitcoin
