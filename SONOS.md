@@ -17,9 +17,8 @@ _Do you like this Feature? Please [support](https://github.com/Rello/audioplayer
 
 ***
 ## Setup
-* Requirement: SOAP for PHP needs to be installed `sudo apt-get install php7.0-soap`
 * Nextcloud => Settings => Personal => Audio Player
-* The controller name needs to be entered
+* Select one of your players from the dropdown
 * The SMB path to the audio files needs to be entered. This needs to be the location of the folder which is linked in `External Storage`
 
 example:<br>
