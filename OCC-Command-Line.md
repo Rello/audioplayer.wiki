@@ -16,7 +16,7 @@ Arguments:<br>
 
 Options:<br>
 `--all` scan all audio files of all known users<br>
-`--debug` run the scan in debug mode (memory usage!)
+`-v/-vv/-vvv` run the scan in debug/verbose mode
 
 ---
 
@@ -29,7 +29,7 @@ Options:<br>
 `--all` reset the whole library of all known users
 
 ## Examples
-`sudo -u www-data php occ audioplayer:scan username --debug`<br>
+`sudo -u www-data php occ audioplayer:scan username -vv`<br>
 `sudo -u www-data php occ audioplayer:scan username1 username2`<br>
 `sudo -u www-data php occ audioplayer:scan --all`<br>
 `sudo -u www-data php occ audioplayer:reset --all`
