@@ -6,13 +6,10 @@ The Audio Player is divided in three main sections:
 ---
 
 ## Navigation / Selection
-- **Playlists** (including Smart Playlists)
-  - Entries in playlist:
-    - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
-    - Standard playlists: unlimited
-  - Default playlist sorting:
-    - Smart Playlists: different, see [Smart Playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists) section below
-    - Standard playlists: manual sort order
+- **Playlists**
+    - [Smart playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#smart-playlists)
+    - [Playlist files](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#playlist-files) (like M3U/PLS)
+    - [Standard playlists](https://github.com/rello/audioplayer/wiki/basic-usage-of-audio-player#standard-playlists)
 - **Artists**
   - Default playlist sorting: `Album` –> `Disc` –> `Track`
   - Special feature: if more than one album, the number of albums of the selected artist in the table header
@@ -104,10 +101,10 @@ Smart Playlists are created automatically. You can also add entries to the _Favo
 
 ### Playlist Files
 #### Stream URLs
-
 Playlist files with _stream URLs_ contain streaming audio of Internet radio. The URL must end with an extension of a registered MIME type (`.mp3`, `.ogg`).
 
-_To be continued …_
+#### Local playlists
+Audio Player is compatible with M3U playlists with relative file paths (relative path compared to the location of the m3u file; no absolute paths)
 
 ### Standard Playlists
 To create, edit, or delete a standard playlist, change the navigation dropdown to `Playlists`.  
