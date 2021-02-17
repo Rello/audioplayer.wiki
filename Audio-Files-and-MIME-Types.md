@@ -21,7 +21,8 @@ After that some internal tables need to be updated with the following occ comman
 		"ogg": ["audio/ogg"],
 		"opus": ["audio/ogg"],
 		"pls": ["audio/x-scpls", "text/plain"],
-		"wav": ["audio/wav"]
+		"wav": ["audio/wav"],
+		"aac": ["audio/aac"]
 	}
 
 ## Not yet supported by Audio Player
