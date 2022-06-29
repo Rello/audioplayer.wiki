@@ -1,7 +1,10 @@
 **Do you like Audio Player?**
 
-A little motivation for drinks or so will keep the ideas flowing and the releases growing :-)
+A little motivation will keep the ideas flowing and the releases growing :-)
 <br>Thank you for your support, ideas, and feature requests …
+
+## GitHub Sponsor
+[![](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/Rello)
 
 ## Bitcoin
 <img src="https://raw.githubusercontent.com/rello/screenshots/master/mRUiMxn.png" alt="Bitcoin" width="250" height="250" title="Donate with Bitcoin"><br>
