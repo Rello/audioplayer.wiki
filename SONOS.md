@@ -1,35 +1,13 @@
-# Audio Player with SONOS playback (v.2.4)
+The separate [Audio Player SONOS add-on](https://github.com/Rello/audioplayer_sonos) sends your selected music to a SONOS speaker and controls playback. The speaker reads files directly from SMB storage; Audio Player does not relay browser audio or AirPlay.
 
-_Do you like this Feature? Please [support](https://github.com/Rello/audioplayer/wiki/Donate) the continuous updates with a little appreciation_
-***
-
-### What it does not do:
-* **Streaming**. Audio Player does not stream using AirPlay or similar
-* Audio Player does not play the file in the browser when in "SONOS Mode"
-
-### What it does do:
-* All titles need to be stored in a location, which can be reached via SMB from the SONOS controller
-* The SMB location needs to be available in the SONOS App `Music Library` section
-* Audio Player will use the internal location from Nextcloud and **hand over** the SMB path of that file to the controller
-* Audio Player will fill the queue of the SONOS controller with the selected playlist/album
-* Audio Player will act as a remote (start/pause/next/prev/volume up/volume down) to your SONOS
-* SONOS will play all audio on its own
-
-***
 ## Setup
-* Nextcloud => Settings => Personal => Audio Player
-* Select one of your players from the dropdown
-* The SMB path to the audio files needs to be entered. This needs to be the location of the folder which is linked in `External Storage`
 
-example:<br>
-* all files are located at `qnap/Multimedia/iTunes/Music/`
-* Nextcloud `External Storage` is set up to this path with the folder name `Party`
-* Nextcloud files app shows your music as e.g. `/Party/Album1/1.mp3`
-* => the input path needs to be `qnap/Multimedia/iTunes/Music/`
+1. Enable the SONOS add-on alongside Audio Player.
+2. Add the SMB music location to your SONOS music library. The files must also be accessible in Nextcloud.
+3. In Nextcloud **Personal settings → Audio Player**, select the SONOS player, enter the **local SMB Path**, and save both settings.
 
-***
-## Problem Analysis
-* reopen personal settings and verify that the controller & path is saved
-* within Audio Player, select open the sidebar for a file via "…"
-* Select the SONOS tabview (only visible when in SONOS mode)
-* verify the shown `combined link` if the path is correct
+Use the actual SMB location, not the Nextcloud mount name. For example, if `/Party/Album/track.mp3` maps to `qnap/Multimedia/Music/Album/track.mp3`, enter `qnap/Multimedia/Music/`.
+
+## Troubleshooting
+
+Reopen settings to check the saved player and path. In Audio Player, open a track's sidebar and its SONOS tab, then check the **Combined link**. The speaker must be able to read that SMB file.

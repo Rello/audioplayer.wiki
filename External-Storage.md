@@ -1,14 +1,18 @@
-A library scan on external storage can cause significant performance implications when using certain SMB connections.
+## Missing files
 
-Indications are:
+First check that the music is visible and readable in Nextcloud Files. Audio Player indexes Nextcloud's file cache, so a newly connected storage may need a Nextcloud file scan before an Audio Player scan.
 
-* warning on a library scan  
-  `Attention: Only slow indexing due to server config. See Audio Player wiki on GitHub for details.`
-* PHP error  
-  `… unable to create pipe Too many open files at …`
- 
-In these cases, it is advised to install the alternative `libsmbclient-php`.
-* Source: https://github.com/eduardok/libsmbclient-php
-* Install e.g. on Debian: `sudo apt-get install php-smbclient`
+An administrator can run this from the Nextcloud directory, using the server's web-server user:
 
-Additional information: [Nextcloud Server Administration Manual – SMB/CIFS](https://docs.nextcloud.com/server/12/admin_manual/configuration_files/external_storage/smb.html)
+```sh
+sudo -u www-data php occ files:scan username
+sudo -u www-data php occ audioplayer:scan username
+```
+
+Check the configured [music folder and exclusions](Specific-Media-Folder) if tracks are still missing.
+
+## Slow SMB scans
+
+For slow scans or pipe / open-file errors on SMB storage, use the PHP smbclient extension (`php-smbclient` / `libsmbclient-php`) on the Nextcloud server.
+
+See the [Nextcloud SMB/CIFS guide](https://docs.nextcloud.com/server/latest/admin_manual/configuration_files/external_storage/smb.html) for configuration.

@@ -1,42 +1,45 @@
-To process all audio formats supported by Audio Player, it can be necessary to add unknown formats to Nextcloud and ownCloud, in case they are not included in the current version yet.<br> 
-Playing the formats supported by Audio Player depends on [the browser](https://github.com/rello/audioplayer/wiki/audio-files-and-mime-types#browser-support).
+## Formats indexed
 
-## Add Custom MIME Types
-By default Nextcloud and ownCloud are distributed with `resources/config/mimetypemapping.dist.json`. _Do not_ modify this file, as it will be replaced when Nextcloud or ownCloud is updated.
+| Files | MIME type |
+|---|---|
+| MP3 | `audio/mpeg` |
+| M4A, M4B, MP4 audio | `audio/mp4` |
+| Ogg Vorbis, Opus | `audio/ogg` |
+| WAV | `audio/wav` |
+| FLAC | `audio/flac` |
+| AIF, AIFF | `audio/x-aiff` |
+| AAC | `audio/aac` |
+| M3U, M3U8 playlists | `audio/mpegurl` |
+| PLS playlists | `audio/x-scpls` |
+| XSPF playlists | `application/xspf+xml` |
 
-Create a `config/mimetypemapping.json` file and add your required MIME types.
+Playlist files reference audio files or stream URLs; they are not audio codecs.
 
-After that some internal tables need to be updated with the following occ commands:
-* `./occ maintenance:mimetype:update-db --repair-filecache` 
-* `./occ maintenance:mimetype:update-js`.
+Use M3U for local tracks with paths relative to the playlist file, or M3U/PLS for stream URLs. XSPF files are detected by the scanner, but there is no dedicated XSPF parser.
 
-## Content of `mimetypemapping.json`
-	{
-		"flac": ["audio/flac"],
-		"m3u": ["audio/mpegurl", "text/plain"],
-		"m3u8": ["audio/mpegurl", "text/plain"],
-		"m4a": ["audio/mp4"],
-		"m4b": ["audio/mp4"],
-		"mp3": ["audio/mpeg"],
-		"ogg": ["audio/ogg"],
-		"opus": ["audio/ogg"],
-		"pls": ["audio/x-scpls", "text/plain"],
-		"wav": ["audio/wav"],
-		"aac": ["audio/aac"]
-	}
+## Browser support
 
-## Not yet supported by Audio Player
-	{
-		"webm": ["audio/webm"],
-		"wma": ["audio/x-ms-wma"],
-		"xspf": ["application/xspf+xml", "text/plain"]
-	}
+Indexing a file does not guarantee playback. Codec support depends on your browser and operating system. Check **Formats supported by the browser** in Nextcloud **Personal settings → Audio Player**.
 
-## Browser Support
-To evaluate your browser capabilities, go to the settings of Audio Player, located in the hideable navigation on the left. In the lower area of the settings it shows the MIME types **not** supported by your current browser.  
-In case your browser does not support a MIME type which is indexed by Audio Player, the title is still shown in playlists, will be highlighted in a different font style and can not be played. On the sharing page you will see a hint about the unsupported MIME type instead of the Share Player.  
-Displaying of the embedded cover art – especially on the sharing page – depends on the preview function of the cloud and the graphics capabilities of the server.
+## Missing MIME types
 
-- [FLAC](https://en.wikipedia.org/wiki/FLAC) audio format is supported since [Mozilla&#160;Firefox](https://mozilla.org/firefox)&#160;51 and [Google&#160;Chrome](https://google.com/chrome/browser)&#160;56.
-- From version 6.0, [Samsung&#160;Internet](http://developer.samsung.com/internet) (SamsungBrowser) supports FLAC because it’s based on Chrome&#160;56 or higher.
-- Although [Opera Browser](https://www.opera.com/) is not actively supported, FLAC support is enabled since version&#160;43.
+If Nextcloud assigns an incorrect MIME type, an administrator can add the affected extension to `config/mimetypemapping.json`. Preserve existing custom entries and leave `resources/config/mimetypemapping.dist.json` unchanged.
+
+For example:
+
+```json
+{
+  "aif": ["audio/x-aiff"],
+  "aiff": ["audio/x-aiff"]
+}
+```
+
+From the Nextcloud directory, update existing files and scan Audio Player again. Adapt `www-data` to your web-server user.
+
+```sh
+sudo -u www-data php occ maintenance:mimetype:update-db --repair-filecache
+sudo -u www-data php occ maintenance:mimetype:update-js
+sudo -u www-data php occ audioplayer:scan username
+```
+
+See [Nextcloud MIME type management](https://docs.nextcloud.com/server/latest/admin_manual/configuration_mimetypes/index.html).

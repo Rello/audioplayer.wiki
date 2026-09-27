@@ -1,35 +1,24 @@
-The main activities can be performed from occ:
-*  resetting the music library for one user
-*  resetting the music library for all users
-*  initial search for audio files for one user
-*  initial search for audio files for all users
-*  starting a global rescan e.g. in case of:
-  *  app version upgrades
-  *  changed audio files (tags, cover)
+Run commands from the Nextcloud directory as the web-server user. These examples use `www-data`; adapt it to your server.
 
----
+## Scan
 
-`occ audioplayer:scan [options] [--] [< user_id >]…`
+Scan new or changed audio and playlist files within each user's configured music folder:
 
-Arguments:<br>
-`user_id` scan all audio files of the given user(s)
+```sh
+sudo -u www-data php occ audioplayer:scan username
+sudo -u www-data php occ audioplayer:scan username1 username2
+sudo -u www-data php occ audioplayer:scan --all
+```
 
-Options:<br>
-`--all` scan all audio files of all known users<br>
-`-v/-vv/-vvv` run the scan in debug/verbose mode
+Add `-v` or `-vv` for diagnostic output.
 
----
+## Reset
 
-`occ audioplayer:reset [options] [--] [< user_id >]…`
+**Reset deletes the indexed library, Audio Player playlists, streams, and playback statistics. It does not delete music files.** Scan again to rebuild the library.
 
-Arguments:<br>
-`user_id` reset the whole library of the given user(s)
+```sh
+sudo -u www-data php occ audioplayer:reset username
+sudo -u www-data php occ audioplayer:reset --all
+```
 
-Options:<br>
-`--all` reset the whole library of all known users
-
-## Examples
-`sudo -u www-data php occ audioplayer:scan username -vv`<br>
-`sudo -u www-data php occ audioplayer:scan username1 username2`<br>
-`sudo -u www-data php occ audioplayer:scan --all`<br>
-`sudo -u www-data php occ audioplayer:reset --all`
+`--all` affects every Nextcloud user.

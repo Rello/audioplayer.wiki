@@ -1,32 +1,19 @@
-The scanner is processing the [ID3v2](http://id3.org/) information in UTF-8 of an audio file.
-The following fields are extracted:
-- Title
-- Subtitle
-- Artist
-- Album Artist
-- Composer
-- Album
-- Genre
-- Year
-- Disc Number
-- Track Number
-- Bitrate (kBit/s)
-- Attached Picture (covers)
-- <abbr title="International Standard Recording Code">ISRC</abbr><sup>[[1](https://en.wikipedia.org/wiki/International_Standard_Recording_Code)][[2](http://isrc.ifpi.org)]</sup>
-- Copyright
+## Metadata
 
-## What is the Album Artist?
-During the scan the following logic is stored in the database:
-* if album artist is maintained in track, it is stored for the album
-* if multiple album artists are maintained in the tracks, "Various Artists" ist stored
+Audio Player reads embedded metadata during scanning: title, subtitle, artist, album artist, composer, album, genre, year, disc and track numbers, ISRC, and copyright. It also reads duration and bitrate.
 
-During the display of the album cover art view, the following logic applies:
-* check if an album artist (including "Various") is stored for the album => display as album artist
-* if no album artist exists, load all artists from the tracks of the album
-* if all the same artists => display as album artist
-* if there is more than one artist => display "various" as album artist
+If the title is missing, the filename is used. Scan again after changing file metadata.
 
-## Cover Art
-* The cover from the folder of the audio file is searched in the following sequence:<br>
-`cover.jpg` –> `cover.png` –> `folder.jpg` –> `folder.png`
-* If no folder image is found, ID3 tags are searched for included cover arts.
+## Album artist
+
+An embedded album artist takes priority. Conflicting album artists are grouped as **Various Artists**. If no album artist is stored, the album view uses the track artists; multiple artists are shown as **various**.
+
+## Cover art
+
+The scanner checks the track folder for images in this order:
+
+1. `cover.jpg`, `Cover.jpg`, `cover.jpeg`, `Cover.jpeg`, `cover.png`, `Cover.png`
+2. The same extensions and capitalization for `folder` / `Folder`
+3. The same extensions and capitalization for `front` / `Front`
+
+The first matching image is used. If none exists, Audio Player uses embedded artwork.
